@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            width: 300px;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 10px 0;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        #status {
+            margin-top: 10px;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <h3>Keybr Voice Over</h3>
+    <label>OpenAI API Key:</label>
+    <input type="password" id="apiKey" placeholder="sk-...">
+    <button id="save">Save</button>
+    <div id="status"></div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

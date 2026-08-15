@@ -1,0 +1,32 @@
+{
+    "manifest_version": 3,
+    "name": "speakr",
+    "version": "1.0",
+    "description": "Adds a voice-over button to keybr.com typing lessons, using your own OpenAI API key.",
+    "icons": {
+        "32": "assets/icon.png",
+        "48": "assets/icon.png",
+        "128": "assets/icon.png"
+    },
+    "background": {
+        "service_worker": "service-worker.js",
+        "type": "module"
+    },
+    "action": {
+        "default_popup": "src/index.html"
+
+    },
+    "content_scripts": [
+        {
+            "matches": ["*://*.keybr.com/*"],
+            "js": ["src/content.js"]
+        }
+    ],
+    "permissions": [
+        "scripting",
+        "storage"
+    ],
+    "host_permissions": [
+        "https://api.openai.com/*"
+    ]
+}
