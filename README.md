@@ -16,11 +16,10 @@ This extension adds a tiny icon nested in the keybr controls that lets you creat
 ## Disclaimer
 
 This is a very early draft, and there are known issues, such as but not limited to:
-
-- [] the audio loads quite long
-- [] when loaded, the audio doesn't stop
-- [] thus, the audio may get multiplied if the button is pressed a few times in a row, creating an echo effect
-- [] any changes to the webpage make the audio button disappear 
+- [ ] the audio loads quite long
+- [ ] when loaded, the audio doesn't stop
+- [ ] thus, the audio may get multiplied if the button is pressed a few times in a row, creating an echo effect
+- [ ] any changes to the webpage make the audio button disappear 
 
 All of these are subjects for future improvements.
 
