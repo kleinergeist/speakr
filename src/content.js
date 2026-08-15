@@ -38,8 +38,14 @@ const getLessonText = () => {
 
 const addButton = (parent) => {
     const button = document.createElement("button");
-    button.innerText = "Play";
     button.title = "Play audio";
+
+    const icon = document.createElement("img");
+    icon.src = chrome.runtime.getURL("assets/icon-2.png");
+    icon.alt = "Play audio";
+    icon.style.width = "15px";
+    icon.style.height = "15px";
+    button.appendChild(icon);
     
     const existingButton = parent.querySelector('button');
     if (existingButton) {
